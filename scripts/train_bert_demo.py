@@ -3,7 +3,7 @@
 Trains on a Mac (MPS) or CPU in ~10-15 min, pushes the weights, and writes a
 ``dia_report`` block into the model card. Requires the ``examples`` extra:
 
-    pip install "ai-impact-accounting[examples,measure]"
+    pip install "ai-impact-accounting-test[examples,measure]"
 
 The only DIA-specific lines are ``with track(...)`` and ``t.push(...)``.
 """

@@ -5,7 +5,7 @@ huggingface_hub's ``WebhooksServer``, whose routing changed between hub versions
 For local viewing the webhook server isn't needed, so this launches the dashboard
 directly. Requires the ``dashboard`` extra:
 
-    pip install "ai-impact-accounting[dashboard]"
+    pip install "ai-impact-accounting-test[dashboard]"
 """
 
 import os

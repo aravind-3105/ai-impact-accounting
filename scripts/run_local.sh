@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Local DIA dashboard: ingest the demo model into state, then launch the UI.
 #
-# Requires:  pip install "ai-impact-accounting[dashboard]"
+# Requires:  pip install "ai-impact-accounting-test[dashboard]"
 # Usage:     ./scripts/run_local.sh [model-id]
 #
 # Override demo defaults with your own Hugging Face namespace:

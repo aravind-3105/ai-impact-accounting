@@ -29,7 +29,7 @@ wheels = [
 ]
 
 [[package]]
-name = "ai-impact-accounting"
+name = "ai-impact-accounting-test"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
@@ -114,7 +114,7 @@ docs = [
 [package.metadata]
 requires-dist = [
     { name = "accelerate", specifier = ">=1.14.0" },
-    { name = "ai-impact-accounting", extras = ["measure", "dashboard"], marker = "extra == 'all'" },
+    { name = "ai-impact-accounting-test", extras = ["measure", "dashboard"], marker = "extra == 'all'" },
     { name = "codecarbon", marker = "extra == 'measure'", specifier = ">=2.3" },
     { name = "datasets", specifier = ">=5.0.0" },
     { name = "datasets", marker = "extra == 'examples'", specifier = ">=2.18" },

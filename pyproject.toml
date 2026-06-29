@@ -1,5 +1,5 @@
 [project]
-name = "ai-impact-accounting"
+name = "ai-impact-accounting-test"
 version = "0.1.0"
 description = "Data and Impact Accounting (DIA) to track the carbon and water footprint of open-source AI and its derivatives"
 readme = "README.md"
@@ -53,7 +53,7 @@ examples = [
     "peft>=0.10",
     "sentencepiece>=0.2",
 ]
-all = ["ai-impact-accounting[measure,dashboard]"]
+all = ["ai-impact-accounting-test[measure,dashboard]"]
 
 [project.scripts]
 dia = "ai_impact_accounting.producer.cli:main"

@@ -1,4 +1,9 @@
 name: publish testpypi
+# TestPyPI trusted publisher (test.pypi.org):
+#   project: ai-impact-accounting-test
+#   owner: aravind-3105 / repo: ai-impact-accounting
+#   workflow: publish-testpypi.yml
+#   environment: testpypi
 permissions:
   contents: read
 
@@ -12,7 +17,7 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: pypi
+    environment: testpypi
     permissions:
       id-token: write
     steps:
