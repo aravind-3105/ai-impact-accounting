@@ -1,6 +1,6 @@
 [project]
 name = "ai-impact-accounting-test"
-version = "0.1.0"
+version = "0.1.0.post2"
 description = "Data and Impact Accounting (DIA) to track the carbon and water footprint of open-source AI and its derivatives"
 readme = "README.md"
 authors = [{name = "Vector Institute", email = "ai_engineering@vectorinstitute.ai"}]
